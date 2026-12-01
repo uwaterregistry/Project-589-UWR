@@ -37,6 +37,7 @@ exceeding the available resource. The CGWB Aquifer Mapping and Management Plan f
 reports a groundwater development stage of 112.90%, with groundwater draft exceeding 
 annual groundwater resource availability, and identifies over-exploitation, frequent droughts 
 and poor aquifer sustainability as key groundwater issues.  
+
 The project addresses this local water-resource pressure by conserving rainfall-generated runoff 
 and retaining water within the project catchments through water-conservation and harvesting 
 interventions. The retained water provides an opportunity for infiltration and percolation into 
@@ -47,7 +48,9 @@ provides supporting evidence of long-term groundwater-level variation. The mean 
 table depth increased from approximately 18.9 m below ground level in 2000 to about 32.5 m 
 below ground level in 2017, indicating a substantial deepening of the groundwater table during 
 this period. Subsequently, the depth reduced to approximately 24.8 m below ground level by 
-2026, indicating a partial recovery in groundwater levels. The project activity therefore forms 
+2026, indicating a partial recovery in groundwater levels. 
+
+The project activity therefore forms 
 part of the broader water-conservation and recharge efforts aimed at improving local water 
 availability. The observed groundwater trend is used as supporting evidence of groundwater 
 conditions and is not independently attributed entirely to the project. Publicly available 
