@@ -52,12 +52,14 @@ part of the broader water-conservation and recharge efforts aimed at improving l
 availability. The observed groundwater trend is used as supporting evidence of groundwater 
 conditions and is not independently attributed entirely to the project. Publicly available 
 information on Piplantri also reports the use of watershed measures such as check dams and 
-rainwater harvesting to control runoff and improve water availability.  
+rainwater harvesting to control runoff and improve water availability.
+
 • Collect unutilized water or rainwater and preserve it for future use: The project captures 
 rainfall-generated runoff within the respective contributing catchments instead of allowing the 
 available runoff to be rapidly lost as uncontrolled surface flow. The water-conservation and 
 harvesting interventions temporarily retain runoff and provide an opportunity for infiltration, 
 percolation and local water availability. 
+
 This approach is consistent with the wider watershed-management practices reported for 
 Piplantri, where check dams and other measures have been used to control the movement of 
 rainwater and maximise rainwater harvesting. Public documentation of Piplantri reports that 
